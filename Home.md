@@ -11,6 +11,9 @@
 400 kcal and more - over 7 to 8 hours
 
 ### Calculation
-Step 1: carbohydrates * 4<br />
-Step 2: kcal - carbohydrates / 100<br />
-Step 3: result from step 2 * factor
+**Step 1 for carbohydrates**<br />
+carbohydrates * 4<br />
+**Step 2 for FPU**<br />
+kcal - carbohydrates / 100<br />
+**Step 3 for insulin**<br />
+result from step 2 * factor
