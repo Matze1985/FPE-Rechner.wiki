@@ -1,11 +1,11 @@
 # Welcome to the FPU-Calculation wiki!
 
 ## Calculation FPU: 
-**1 FPE**<br />
+**1 FPU**<br />
 100 kcal - over 3 hours<br />
-**2 FPE**<br />
+**2 FPU**<br />
 200 kcal - over 4 hours<br />
-**3 FPE**<br />
+**3 FPU**<br />
 300 kcal - over 5 hours<br />
-**> 4 FPE**<br />
-greater than 400 kcal - over 7 to 8 hours
+**4 FPU and more**<br />
+400 kcal and more - over 7 to 8 hours
