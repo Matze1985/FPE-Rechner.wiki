@@ -1,4 +1,3 @@
-# Welcome to the FPU-Calculation wiki!
 ## Time factors
 **1 FPU**<br />
 100 kcal - over 3 hours<br />
