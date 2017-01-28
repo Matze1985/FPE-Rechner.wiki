@@ -1,4 +1,4 @@
-# App Informations
+# App informations
 
 # Index
 * [**FPU-Calculator**](https://github.com/Matze1985/FPE-Rechner/wiki/FPU-Calculator)
