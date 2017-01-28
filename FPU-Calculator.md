@@ -1,3 +1,5 @@
+![Screenshot 1](https://lh3.googleusercontent.com/zSNax65F11TKz5MjYyLfsCWLs_kEGCIxECkCoFwVnKJ61EDP-WVqDI2gIuVaqAPpankS=h500)
+
 ## Time factors
 **1 FPU**<br />
 100 kcal - over 3 hours<br />
