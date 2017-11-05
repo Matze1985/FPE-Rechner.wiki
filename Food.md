@@ -11,3 +11,6 @@ Name
 
 Carbohydrates
 * Only numbers with "." are allowed
+
+Kcal
+* Only numbers are allowed
