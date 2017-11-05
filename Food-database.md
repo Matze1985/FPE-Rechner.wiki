@@ -2,4 +2,5 @@
 
 # Food database
 The CSV file with the file name _FPE-CALC_Food.csv_  must be located in the downloads folder for import and export
-Name 
+
+## Rules for a correct import
