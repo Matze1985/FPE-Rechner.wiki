@@ -5,7 +5,7 @@ The separation of two ";" characters is allowed.
 ## Rules for a correct import
 Name 
 * At least one uppercase or lowercase letter
-* More than 23 characters are not allowed (cut by export)
+* More than 23 characters are not allowed (cut by import)
 
 Carbohydrates
 * Only numbers with "." are allowed
