@@ -8,3 +8,6 @@ The separation of two ";" characters is allowed.
 Name 
 * At least one uppercase or lowercase letter
 * More than 23 characters are not allowed
+
+Carbohydrates
+* Only numbers with "." are allowed
