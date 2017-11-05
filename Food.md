@@ -4,3 +4,5 @@
 The CSV file with the file name _FPE-CALC_Food.csv_  must be located in the downloads folder for import and export
 
 ## Rules for a correct import
+Name 
+* at least one uppercase or lowercase letter
