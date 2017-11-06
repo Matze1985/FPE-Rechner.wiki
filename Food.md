@@ -2,9 +2,11 @@
 
 # Manage food
 Name 
-* Blank entry becomes a "Dummy" entry
+* Blank entry becomes a ""Dummy (Empty)" entry
+* An entry without a letter becomes "Dummy (A-Z)"
 * No duplicate names allowed
 * ";" becomes ","
+* More than 23 characters are not allowed (cut by input)
 
 Carbohydrates
 * Blank entry becomes "0"
